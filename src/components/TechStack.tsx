@@ -21,7 +21,7 @@ const TechStack = () => {
   {
     title: "Standards & Interfaces",
     items: "PCIe, AXI, AMBA, NVLink, DDR4/5, HBM, Ethernet, USB, SPI, I2C"
-  }
+  },
   {
     title: "Emulation & Debug Tools: ",
     items: "Synopsys ZeBu, Palladium, Verdi, waveform analysis tools, in-circuit emulators"
